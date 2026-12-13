@@ -1,0 +1,16 @@
+C:\Users\Virtual\Documents\GitHub\Programming-Challengesv4_in_csharp\Bellman Ford Simulation #135\Bellman Ford Simulation #135\bin\Debug\net10.0\Bellman Ford Simulation #135.exe
+C:\Users\Virtual\Documents\GitHub\Programming-Challengesv4_in_csharp\Bellman Ford Simulation #135\Bellman Ford Simulation #135\bin\Debug\net10.0\Bellman Ford Simulation #135.deps.json
+C:\Users\Virtual\Documents\GitHub\Programming-Challengesv4_in_csharp\Bellman Ford Simulation #135\Bellman Ford Simulation #135\bin\Debug\net10.0\Bellman Ford Simulation #135.runtimeconfig.json
+C:\Users\Virtual\Documents\GitHub\Programming-Challengesv4_in_csharp\Bellman Ford Simulation #135\Bellman Ford Simulation #135\bin\Debug\net10.0\Bellman Ford Simulation #135.runtimeconfig.dev.json
+C:\Users\Virtual\Documents\GitHub\Programming-Challengesv4_in_csharp\Bellman Ford Simulation #135\Bellman Ford Simulation #135\bin\Debug\net10.0\Bellman Ford Simulation #135.dll
+C:\Users\Virtual\Documents\GitHub\Programming-Challengesv4_in_csharp\Bellman Ford Simulation #135\Bellman Ford Simulation #135\bin\Debug\net10.0\Bellman Ford Simulation #135.pdb
+C:\Users\Virtual\Documents\GitHub\Programming-Challengesv4_in_csharp\Bellman Ford Simulation #135\Bellman Ford Simulation #135\obj\Debug\net10.0\Bellman Ford Simulation #135.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Virtual\Documents\GitHub\Programming-Challengesv4_in_csharp\Bellman Ford Simulation #135\Bellman Ford Simulation #135\obj\Debug\net10.0\Bellman Ford Simulation #135.AssemblyInfoInputs.cache
+C:\Users\Virtual\Documents\GitHub\Programming-Challengesv4_in_csharp\Bellman Ford Simulation #135\Bellman Ford Simulation #135\obj\Debug\net10.0\Bellman Ford Simulation #135.AssemblyInfo.cs
+C:\Users\Virtual\Documents\GitHub\Programming-Challengesv4_in_csharp\Bellman Ford Simulation #135\Bellman Ford Simulation #135\obj\Debug\net10.0\Bellman Ford Simulation #135.csproj.CoreCompileInputs.cache
+C:\Users\Virtual\Documents\GitHub\Programming-Challengesv4_in_csharp\Bellman Ford Simulation #135\Bellman Ford Simulation #135\obj\Debug\net10.0\Bellman Ford Simulation #135.dll
+C:\Users\Virtual\Documents\GitHub\Programming-Challengesv4_in_csharp\Bellman Ford Simulation #135\Bellman Ford Simulation #135\obj\Debug\net10.0\refint\Bellman Ford Simulation #135.dll
+C:\Users\Virtual\Documents\GitHub\Programming-Challengesv4_in_csharp\Bellman Ford Simulation #135\Bellman Ford Simulation #135\obj\Debug\net10.0\Bellman Ford Simulation #135.pdb
+C:\Users\Virtual\Documents\GitHub\Programming-Challengesv4_in_csharp\Bellman Ford Simulation #135\Bellman Ford Simulation #135\obj\Debug\net10.0\Bellman Ford Simulation #135.genruntimeconfig.cache
+C:\Users\Virtual\Documents\GitHub\Programming-Challengesv4_in_csharp\Bellman Ford Simulation #135\Bellman Ford Simulation #135\obj\Debug\net10.0\ref\Bellman Ford Simulation #135.dll
+C:\Users\Virtual\Documents\GitHub\Programming-Challengesv4_in_csharp\Bellman Ford Simulation #135\Bellman Ford Simulation #135\obj\Debug\net10.0\Bellman .E9B76EC2.Up2Date

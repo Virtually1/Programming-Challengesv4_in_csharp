@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Bellman Ford Simulation #135/1.0.0": {
+        "runtime": {
+          "Bellman Ford Simulation #135.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Bellman Ford Simulation #135/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

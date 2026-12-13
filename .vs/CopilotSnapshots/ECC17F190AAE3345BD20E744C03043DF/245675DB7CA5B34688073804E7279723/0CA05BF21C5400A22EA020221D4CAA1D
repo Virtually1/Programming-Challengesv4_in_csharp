@@ -1,0 +1,59 @@
+﻿public class BellmanFordSimulation
+{
+    public struct node
+    {
+        public int id;
+        public arches[] edges;
+    }
+    public struct arches
+    {
+        public int from;
+        public int to;
+        public int weight;
+    }
+    public string graphpath = "Graph.txt";
+    public static int Main()
+    {
+        
+        Random rng1 = new Random();
+        int numernodes = rng1.Next(5, 10);
+        node[] nod = new node[numernodes];
+        nod[0].id = 0;
+        nod[0].edges = new arches[rng1.Next(1, 4)];
+        foreach(arches arch in nod[0].edges)
+        {
+            arch.from = 0;
+        }
+        for (int i = 1; i < numernodes; i++)
+        {
+            int numeredges = rng1.Next(1, 4);
+            nod[i].id = i;
+            nod[i].edges = new arches[numeredges];
+            for (int j = 0; j < numeredges; j++)
+            {
+                nod[i].edges[j].from = i;
+                nod[i].edges[j].to = rng1.Next(0, numernodes);
+                nod[i].edges[j].weight = rng1.Next(-10, 10);
+            }
+        }
+        using (StreamWriter sw = new StreamWriter("Graph.txt"))
+        {
+            foreach (node n in nod)
+            {
+                foreach (arches a in n.edges)
+                {
+                    sw.WriteLine(a.from + " " + a.to + " " + a.weight);
+                }
+            }
+        }
+        foreach (node n in nod)
+        {
+            Console.WriteLine("Node ID: " + n.id);
+            foreach (arches a in n.edges)
+            {
+                Console.WriteLine("Edge from: " + a.from + " to: " + a.to + " weight: " + a.weight);
+            }
+        }
+        return 0;
+    }
+}
